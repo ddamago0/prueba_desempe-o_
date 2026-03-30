@@ -43,6 +43,116 @@ README.md            # Project documentation
 3. Run:
 python app.py
 
+## proof
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 1
+Name student: Daniel
+Enter ID of student: 1042852170
+Enter age of student: 19
+Enter of program: python
+Enter of stade (True or False): True
+
+Saved student.
+
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 2
+Student: Daniel | Identity: 1042852170 | Age: 19 | Program: python | Stade: True 
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 3
+ID of student: 1042852170
+Student: Daniel | Identity: 1042852170 | Age: 19 | Program: python | Stade: True 
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 4
+ID of student: 1042852170
+New age: 20
+New program: English
+New stade: True
+Student update.
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 2
+Student: Daniel | Identity: 1042852170 | Age: 20 | Program: English | Stade: True 
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 5
+Enter indetity to delete: 1042852170
+Delete student.
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 2
+The list of students is empty.
+
+--- MENU ---
+
+1. Add student
+2. Show students
+3. Search student
+4. Update student
+5. Delete student
+6. Exit
+
+Select an option: 6
+leaving...
+
 ## 📚 Learning Goals
 
 * Understand control flow (if, while, for)
